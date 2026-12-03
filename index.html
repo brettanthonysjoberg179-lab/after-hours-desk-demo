@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="googlebot" content="noindex, nofollow">
+<title>Unofficial demo: After-Hours Desk for Dental on Broadway</title>
+<meta name="description" content="Unofficial demonstration chatbot. Not affiliated with Dental on Broadway.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="demo-banner" role="note">
+  <strong>UNOFFICIAL DEMO.</strong> “After-Hours Desk” chatbot demo prepared for Dental on Broadway. Not affiliated with, endorsed by, or operated by Dental on Broadway.
+  Answers come only from their public website (read 4 Dec 2026). Callback requests are <strong>not sent or stored anywhere</strong>.
+</div>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <div class="brand"><span class="brand-main">Dental on Broadway</span><span class="brand-tag">demo mock-up</span></div>
+    <nav class="nav-links" aria-label="Demo navigation">
+      <span>General Dentistry</span><span>Emergency Appointments</span><span>Cosmetic Dentistry</span><span>Dental Implants</span><span>Teeth Straightening</span><span>Contact Us</span>
+    </nav>
+    <a class="btn btn-light" href="tel:0882952828">08 8295 2828</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Glenelg’s trusted dentist since 1927</p>
+        <h1>Smile<span class="serif">, you’re in good hands</span></h1>
+        <p class="lede">You’ve got plenty of reasons to smile. We want you to feel confident in showing yours.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://booking.au.hsone.app/soe/new/Smerdon%20Dental?pid=auelh01" target="_blank" rel="noopener noreferrer">Book an appointment</a>
+          <button class="btn btn-outline" type="button" data-open-chat>Chat with After-Hours Desk</button>
+        </div>
+      </div>
+      <aside class="special-card" aria-label="New Patient Special">
+        <p class="special-kicker">New Patient Special</p>
+        <p class="special-price">$259 <span>Save $100</span></p>
+        <p class="special-inc">Includes:</p>
+        <ul>
+          <li>Comprehensive check-up</li>
+          <li>X-rays</li>
+          <li>Teeth cleaning</li>
+          <li>Fluoride treatment</li>
+        </ul>
+        <p class="fine">Terms &amp; Conditions apply</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="wrap info-grid">
+    <div class="info-card">
+      <h2>Opening hours</h2>
+      <dl class="hours"><dt>Monday – Friday</dt><dd>8:30 AM – 5:00 PM</dd><dt>Saturday – Sunday</dt><dd>Closed</dd></dl>
+      <p class="fine">*After hours appointments available upon request.</p>
+    </div>
+    <div class="info-card">
+      <h2>Contact</h2>
+      <p>08 8295 2828<br>admin@dentalonbroadway.com.au<br>45 Broadway, Glenelg South SA 5045</p>
+    </div>
+    <div class="info-card">
+      <h2>Try the demo chat</h2>
+      <p>Ask about hours, the New Patient Special, health funds, services or booking. Tap the chat bubble in the bottom-right corner.</p>
+      <button class="btn btn-primary" type="button" data-open-chat>Open chat</button>
+    </div>
+  </section>
+
+  <section class="wrap about">
+    <h2>Glenelg Dentist</h2>
+    <p>We provide dental care for the whole family, from toddlers to grandparents, with a personalised and gentle approach. With state-of-the-art technology and a full spectrum of services, we’re committed to helping every patient transform their smile.</p>
+    <p class="fine">Text above is quoted from the Dental on Broadway homepage to show how the chat would sit on their site. This page is a simplified mock-up, not a copy of their website.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>Unofficial demo.</strong> Not affiliated with Dental on Broadway. No patient data is collected: the chat and callback form run entirely in your browser.</p>
+    <p class="fine">Source of answers: <a href="https://www.dentalonbroadway.com.au/" target="_blank" rel="noopener noreferrer">dentalonbroadway.com.au</a> (public pages, read 4 Dec 2026).</p>
+  </div>
+</footer>
+
+<!-- Chat widget -->
+<button class="chat-launcher" id="chatLauncher" type="button" aria-controls="chatPanel" aria-expanded="false" aria-label="Open chat">
+  <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>
+  <span>Chat</span>
+</button>
+
+<section class="chat-panel" id="chatPanel" role="dialog" aria-modal="false" aria-labelledby="chatTitle" hidden>
+  <header class="chat-header">
+    <div>
+      <p class="chat-title" id="chatTitle">After-Hours Desk <span class="pill">Demo</span></p>
+      <p class="chat-sub">Unofficial demo for Dental on Broadway · not affiliated</p>
+    </div>
+    <button class="icon-btn" id="chatClose" type="button" aria-label="Close chat">✕</button>
+  </header>
+  <div class="chat-body" id="chatBody" aria-live="polite"></div>
+  <div class="quick-chips" id="quickChips">
+    <button type="button" data-q="What are your opening hours?">Opening hours</button>
+    <button type="button" data-q="How much is the new patient special?">New patient special</button>
+    <button type="button" data-q="Do you accept HCF?">Health funds</button>
+    <button type="button" data-q="Where are you located?">Location</button>
+    <button type="button" data-q="How can I book an appointment?">Booking</button>
+    <button type="button" data-q="I'd like a callback">Request callback</button>
+  </div>
+  <form class="chat-input" id="chatForm" autocomplete="off">
+    <label class="sr-only" for="chatText">Type your question</label>
+    <input id="chatText" name="q" type="text" placeholder="Ask about hours, fees, health funds…" maxlength="300">
+    <button class="btn btn-primary" type="submit">Send</button>
+  </form>
+</section>
+
+<template id="callbackTemplate">
+  <form class="callback-form" novalidate>
+    <p class="cb-title">Request a callback <span class="pill">Demo</span></p>
+    <label>Name<input name="name" type="text" required maxlength="80" autocomplete="off"></label>
+    <label>Phone<input name="phone" type="tel" required maxlength="20" autocomplete="off" inputmode="tel"></label>
+    <label>Reason for callback<input name="reason" type="text" required maxlength="200" autocomplete="off"></label>
+    <p class="cb-note">Demo only: please don’t enter real personal details. Nothing is sent, saved or emailed.</p>
+    <p class="cb-error" hidden></p>
+    <div class="cb-actions">
+      <button class="btn btn-primary" type="submit">Send callback request</button>
+      <button class="btn btn-ghost" type="button" data-cancel>Cancel</button>
+    </div>
+  </form>
+</template>
+
+<script src="kb.js"></script>
+<script src="chat.js"></script>
+</body>
+</html>
