@@ -69,6 +69,7 @@
   function showCallbackForm() {
     if (body.querySelector('.callback-form')) { body.querySelector('.callback-form input').focus(); return; }
     const node = tpl.content.firstElementChild.cloneNode(true);
+    node.classList.add('is-open');
     body.appendChild(node);
     const err = node.querySelector('.cb-error');
     node.querySelector('[data-cancel]').addEventListener('click', () => node.remove());
