@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="googlebot" content="noindex, nofollow">
+<title>Unofficial demo: After-Hours Desk for Burnside Dental Practice</title>
+<meta name="description" content="Unofficial demonstration chatbot. Not affiliated with Burnside Dental Practice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261204-b1">
+</head>
+<body>
+<div class="demo-banner" role="note">
+  <strong>UNOFFICIAL DEMO.</strong> “After-Hours Desk” chatbot demo prepared for Burnside Dental Practice. Not affiliated with, endorsed by, or operated by Burnside Dental Practice.
+  Answers come only from their public website (read 5 Dec 2026). Callback requests are <strong>not sent or stored anywhere</strong>.
+</div>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <div class="brand"><span class="brand-main">Burnside Dental Practice</span><span class="brand-tag">demo mock-up</span></div>
+    <nav class="nav-links" aria-label="Demo navigation">
+      <span>Dental Treatments</span><span>Emergency Dentistry</span><span>Payment Options</span><span>Health Insurance</span><span>Our Team</span><span>Contact Us</span>
+    </nav>
+    <a class="btn btn-light" href="tel:+61883642557">(08) 8364 2557</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Hazelwood Park · Glynburn Road</p>
+        <h1>Trusted local dentist<span class="serif"> in Adelaide</span></h1>
+        <p class="lede">Welcome to Burnside Dental and Implant Centre.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://www.centaurportal.com/d4w/org-433/search?practiceID=475" target="_blank" rel="noopener noreferrer">Book an appointment</a>
+          <button class="btn btn-outline" type="button" data-open-chat>Chat with After-Hours Desk</button>
+        </div>
+      </div>
+      <aside class="special-card" aria-label="Saturday opening">
+        <p class="special-kicker">Open Saturdays</p>
+        <p class="special-price words">Saturday morning</p>
+        <p class="special-inc">Business hours listed on the Contact page:</p>
+        <ul>
+          <li>Saturday: 8:30 am – 12:00 pm</li>
+          <li>Wednesday &amp; Thursday: until 7:00 pm</li>
+          <li>Rear car park and disabled parking</li>
+        </ul>
+        <p class="fine">As listed on the clinic’s Contact page.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="wrap info-grid">
+    <div class="info-card">
+      <h2>Opening hours</h2>
+      <dl class="hours"><dt>Monday</dt><dd>8:30 am – 5:00 pm</dd><dt>Tuesday</dt><dd>8:30 am – 5:00 pm</dd><dt>Wednesday</dt><dd>8:30 am – 7:00 pm</dd><dt>Thursday</dt><dd>8:30 am – 7:00 pm</dd><dt>Friday</dt><dd>8:30 am – 5:00 pm</dd><dt>Saturday</dt><dd>8:30 am – 12:00 pm</dd><dt>Sunday</dt><dd>Closed</dd></dl>
+      <p class="fine">As listed on the clinic’s Contact page.</p>
+    
+    </div>
+    <div class="info-card">
+      <h2>Contact</h2>
+      <p>(08) 8364 2557<br>admin@<wbr>burnsidedental.com.au<br>537 Glynburn Rd, Hazelwood Park SA 5066</p>
+    </div>
+    <div class="info-card">
+      <h2>Try the demo chat</h2>
+      <p>Ask about hours including Saturday mornings, parking, health funds, payment plans like Zip and Afterpay, emergency dentistry or booking. Tap the chat bubble in the bottom-right corner.</p>
+      <button class="btn btn-primary" type="button" data-open-chat>Open chat</button>
+    </div>
+  </section>
+
+  <section class="wrap about">
+    <h2>Dental services to smile about</h2>
+    <p>We are committed to preventative dental care for life, as well as providing a variety of cosmetic dentistry and restorative dental treatment, including implants, veneers and ceramic fillings, designed to help adults and children to maintain a healthy smile.</p>
+    <p class="fine">Text above is quoted from the Burnside Dental Practice website to show how the chat would sit on their site. This page is a simplified mock-up, not a copy of their website.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>Unofficial demo.</strong> Not affiliated with Burnside Dental Practice. No patient data is collected: the chat and callback form run entirely in your browser.</p>
+    <p class="fine">Source of answers: <a href="https://burnsidedental.com.au/" target="_blank" rel="noopener noreferrer">burnsidedental.com.au</a> (public pages, read 5 Dec 2026).</p>
+  </div>
+</footer>
+
+<!-- Chat widget -->
+<button class="chat-launcher" id="chatLauncher" type="button" aria-controls="chatPanel" aria-expanded="false" aria-label="Open chat">
+  <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>
+  <span>Chat</span>
+</button>
+
+<section class="chat-panel" id="chatPanel" role="dialog" aria-modal="false" aria-labelledby="chatTitle" hidden>
+  <header class="chat-header">
+    <div>
+      <p class="chat-title" id="chatTitle">After-Hours Desk <span class="pill">Demo</span></p>
+      <p class="chat-sub">Unofficial demo for Burnside Dental Practice · not affiliated</p>
+    </div>
+    <button class="icon-btn" id="chatClose" type="button" aria-label="Close chat">✕</button>
+  </header>
+  <div class="chat-body" id="chatBody" aria-live="polite"></div>
+  <div class="quick-chips" id="quickChips">
+    <button type="button" data-q="What are your opening hours?">Opening hours</button>
+    <button type="button" data-q="Are you open on Saturday?">Saturday</button>
+    <button type="button" data-q="Do you have payment plans?">Payment plans</button>
+    <button type="button" data-q="What health funds are you a preferred provider for?">Health funds</button>
+    <button type="button" data-q="Do you do emergency appointments?">Emergency dentistry</button>
+    <button type="button" data-q="I’d like a callback">Request callback</button>
+  </div>
+  <form class="chat-input" id="chatForm" autocomplete="off">
+    <label class="sr-only" for="chatText">Type your question</label>
+    <input id="chatText" name="q" type="text" placeholder="Ask about hours, parking, health funds, services…" maxlength="300">
+    <button class="btn btn-primary" type="submit">Send</button>
+  </form>
+</section>
+
+<template id="callbackTemplate">
+  <form class="callback-form" novalidate>
+    <p class="cb-title">Request a callback by email <span class="pill">Demo</span></p>
+    <label>Name<input name="name" type="text" required maxlength="80" autocomplete="off"></label>
+    <label>Email<input name="email" type="email" required maxlength="120" autocomplete="off" inputmode="email"></label>
+    <label>Reason for callback<input name="reason" type="text" required maxlength="200" autocomplete="off"></label>
+    <label>Phone (optional)<input name="phone" type="tel" maxlength="20" autocomplete="off" inputmode="tel"></label>
+    <p class="cb-note">Demo only: please don’t enter real personal details. Nothing is sent, saved or emailed.</p>
+    <p class="cb-error" hidden></p>
+    <div class="cb-actions">
+      <button class="btn btn-primary" type="submit">Send callback request</button>
+      <button class="btn btn-ghost" type="button" data-cancel>Cancel</button>
+    </div>
+  </form>
+</template>
+
+<script src="kb.js"></script>
+<script src="chat.js"></script>
+</body>
+</html>
