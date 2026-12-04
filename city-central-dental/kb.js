@@ -30,7 +30,7 @@
   const KB = [
     {
       id: 'hours',
-      phrases: ['opening hours', 'open hours', 'business hours', 'trading hours', 'what time do you open', 'what time do you close', 'when are you open', 'are you open', 'hours', 'open on saturday', 'open saturday', 'open on sunday', 'open sunday', 'weekend', 'weekends', 'open late', 'late night', 'evening', 'tuesday night', 'thursday night', 'closing time', 'public holiday', 'public holidays'],
+      phrases: ['opening hours', 'open hours', 'business hours', 'trading hours', 'what time do you open', 'what time do you close', 'when are you open', 'are you open', 'hours', 'saturday', 'open on saturday', 'open saturday', 'sunday', 'open on sunday', 'open sunday', 'weekend', 'weekends', 'open late', 'late night', 'evening', 'tuesday night', 'thursday night', 'closing time', 'public holiday', 'public holidays'],
       keywords: { hours: 3, open: 2, close: 2, closes: 2, saturday: 2, sunday: 2, weekend: 2, evening: 2 },
       answer: 'City Central Dental lists these opening hours:\n' + HOURS + '\n\nThe site lists Monday to Friday only, and doesn’t list weekend opening.',
       sources: [SRC.contact],
@@ -125,6 +125,7 @@
     /\bknocked[- ]out\b/, /\bknock(ed)? out\b/, /\bfell out\b/, /\bbroken\b/, /\bbroke\b/, /\bchipped\b/, /\bcracked\b/,
     /\babscess\b/, /\binfection\b/, /\binfected\b/, /\bfever\b/, /\bthrobbing\b/, /\bagony\b/, /\bpus\b/,
     /\bcan'?t (sleep|eat|walk|move)\b/, /\btoothache\b/, /\binjur(y|ed|ies)\b/, /\bsprain(ed)?\b/,
+    /(?<!bad )\bbreath(e|es|ing|less)?\b/, /\bswallow(s|ed|ing)?\b/, /\b(short|shortness) of breath\b/,
   ].concat(MESSAGES.extraUrgent || []);
   const CLINICAL_PATTERNS = [
     /\bshould i\b/, /\bdo i need\b/, /\bwill i need\b/, /\bis it (safe|normal|serious|ok|okay)\b/,
@@ -136,6 +137,7 @@
     /\broot canal or\b/, /\bor (an? )?extraction\b/, /\bpull (it|my tooth) out\b/, /\bsensitive\b/, /\bsymptoms?\b/,
   ].concat(MESSAGES.extraClinical || []);
   const SEVERE_PATTERNS = [
+    /\b(short|shortness) of breath\b/,
     /\bsevere(ly)?\b/, /\bswelling\b/, /\bswoll?en\b/, /\bfever\b/, /\bbreath(e|ing)\b/, /\bswallow(ing)?\b/,
     /\bknocked[- ]out\b/, /\bknock(ed)? out\b/, /\bbleeding (a lot|heavily|won'?t stop)\b/, /\buncontrolled bleeding\b/,
     /\bcan'?t (breathe|swallow)\b/, /\bthroat\b/, /\btrauma\b/, /\baccident\b/,

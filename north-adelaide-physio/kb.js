@@ -27,7 +27,7 @@
   const KB = [
     {
       id: 'hours',
-      phrases: ['opening hours', 'open hours', 'business hours', 'trading hours', 'what time do you open', 'what time do you close', 'when are you open', 'are you open', 'hours', 'open on saturday', 'open saturday', 'open on sunday', 'open sunday', 'weekend', 'weekends', 'open late', 'closing time'],
+      phrases: ['opening hours', 'open hours', 'business hours', 'trading hours', 'what time do you open', 'what time do you close', 'when are you open', 'are you open', 'hours', 'saturday', 'open on saturday', 'open saturday', 'sunday', 'open on sunday', 'open sunday', 'weekend', 'weekends', 'open late', 'closing time'],
       keywords: { hours: 3, open: 2, close: 2, closes: 2, saturday: 2, sunday: 2, weekend: 2 },
       answer: 'The site footer says: “Open Monday to Friday 8:00 am – 6:00 pm.” It doesn’t list Saturday or Sunday opening hours.\n\nThe homepage also advertises a “7 Day Emergency Physiotherapy” service for people who urgently need to see a physiotherapist. Please contact the clinic on (08) 7082 0130 for details.',
       sources: [SRC.home],
@@ -36,7 +36,7 @@
       id: 'location',
       phrases: ['where are you', 'where is the clinic', 'location', 'address', 'find you', 'directions', 'how do i get there', 'parking'],
       keywords: { where: 2, location: 3, address: 3, directions: 3, located: 3, parking: 3 },
-      answer: 'North Adelaide Physiotherapy is at Office 18/183 Tynte Street, North Adelaide SA 5006. The homepage describes it as conveniently located in North Adelaide, approximately 1 km from the Adelaide CBD.',
+      answer: 'North Adelaide Physiotherapy is at Office 18/183 Tynte Street, North Adelaide SA 5006. The homepage describes it as conveniently located in North Adelaide.',
       sources: [SRC.home, SRC.contact],
     },
     {
@@ -123,6 +123,7 @@
     /\bknocked[- ]out\b/, /\bknock(ed)? out\b/, /\bfell out\b/, /\bbroken\b/, /\bbroke\b/, /\bchipped\b/, /\bcracked\b/,
     /\babscess\b/, /\binfection\b/, /\binfected\b/, /\bfever\b/, /\bthrobbing\b/, /\bagony\b/, /\bpus\b/,
     /\bcan'?t (sleep|eat|walk|move)\b/, /\btoothache\b/, /\binjur(y|ed|ies)\b/, /\bsprain(ed)?\b/,
+    /(?<!bad )\bbreath(e|es|ing|less)?\b/, /\bswallow(s|ed|ing)?\b/, /\b(short|shortness) of breath\b/,
   ].concat(MESSAGES.extraUrgent || []);
   const CLINICAL_PATTERNS = [
     /\bshould i\b/, /\bdo i need\b/, /\bwill i need\b/, /\bis it (safe|normal|serious|ok|okay)\b/,
@@ -134,6 +135,7 @@
     /\broot canal or\b/, /\bor (an? )?extraction\b/, /\bpull (it|my tooth) out\b/, /\bsensitive\b/, /\bsymptoms?\b/,
   ].concat(MESSAGES.extraClinical || []);
   const SEVERE_PATTERNS = [
+    /\b(short|shortness) of breath\b/,
     /\bsevere(ly)?\b/, /\bswelling\b/, /\bswoll?en\b/, /\bfever\b/, /\bbreath(e|ing)\b/, /\bswallow(ing)?\b/,
     /\bknocked[- ]out\b/, /\bknock(ed)? out\b/, /\bbleeding (a lot|heavily|won'?t stop)\b/, /\buncontrolled bleeding\b/,
     /\bcan'?t (breathe|swallow)\b/, /\bthroat\b/, /\btrauma\b/, /\baccident\b/,

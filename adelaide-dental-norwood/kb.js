@@ -33,7 +33,7 @@
   const KB = [
     {
       id: 'hours',
-      phrases: ['opening hours', 'open hours', 'business hours', 'trading hours', 'what time do you open', 'what time do you close', 'when are you open', 'are you open', 'hours', 'open on saturday', 'open saturday', 'open on sunday', 'open sunday', 'weekend', 'weekends', 'open late', 'closing time'],
+      phrases: ['opening hours', 'open hours', 'business hours', 'trading hours', 'what time do you open', 'what time do you close', 'when are you open', 'are you open', 'hours', 'saturday', 'open on saturday', 'open saturday', 'sunday', 'open on sunday', 'open sunday', 'weekend', 'weekends', 'open late', 'closing time'],
       keywords: { hours: 3, open: 2, close: 2, closes: 2, saturday: 2, sunday: 2, weekend: 2 },
       answer: 'Adelaide Dental lists these opening hours:\n• Monday – Friday: 8am – 5pm\n\nThe site doesn’t list any Saturday or Sunday hours.',
       sources: [SRC.home, SRC.payments],
@@ -42,8 +42,8 @@
       id: 'location',
       phrases: ['where are you', 'where is the clinic', 'location', 'address', 'find you', 'directions', 'how do i get there', 'parking'],
       keywords: { where: 2, location: 3, address: 3, directions: 3, located: 3, parking: 3 },
-      answer: 'Adelaide Dental’s contact details list 76 Fullarton Road, Norwood SA 5067. (One page of the site, Our Approach, mentions “Rundle Mall”, so please confirm the address with the clinic if you’re unsure.)',
-      sources: [SRC.contact, SRC.home, SRC.approach],
+      answer: 'Adelaide Dental’s contact details list 76 Fullarton Road, Norwood SA 5067.',
+      sources: [SRC.contact, SRC.home],
     },
     {
       id: 'contact',
@@ -150,6 +150,7 @@
     /\bknocked[- ]out\b/, /\bknock(ed)? out\b/, /\bfell out\b/, /\bbroken\b/, /\bbroke\b/, /\bchipped\b/, /\bcracked\b/,
     /\babscess\b/, /\binfection\b/, /\binfected\b/, /\bfever\b/, /\bthrobbing\b/, /\bagony\b/, /\bpus\b/,
     /\bcan'?t (sleep|eat|walk|move)\b/, /\btoothache\b/, /\binjur(y|ed|ies)\b/, /\bsprain(ed)?\b/,
+    /(?<!bad )\bbreath(e|es|ing|less)?\b/, /\bswallow(s|ed|ing)?\b/, /\b(short|shortness) of breath\b/,
   ].concat(MESSAGES.extraUrgent || []);
   const CLINICAL_PATTERNS = [
     /\bshould i\b/, /\bdo i need\b/, /\bwill i need\b/, /\bis it (safe|normal|serious|ok|okay)\b/,
@@ -161,6 +162,7 @@
     /\broot canal or\b/, /\bor (an? )?extraction\b/, /\bpull (it|my tooth) out\b/, /\bsensitive\b/, /\bsymptoms?\b/,
   ].concat(MESSAGES.extraClinical || []);
   const SEVERE_PATTERNS = [
+    /\b(short|shortness) of breath\b/,
     /\bsevere(ly)?\b/, /\bswelling\b/, /\bswoll?en\b/, /\bfever\b/, /\bbreath(e|ing)\b/, /\bswallow(ing)?\b/,
     /\bknocked[- ]out\b/, /\bknock(ed)? out\b/, /\bbleeding (a lot|heavily|won'?t stop)\b/, /\buncontrolled bleeding\b/,
     /\bcan'?t (breathe|swallow)\b/, /\bthroat\b/, /\btrauma\b/, /\baccident\b/,
