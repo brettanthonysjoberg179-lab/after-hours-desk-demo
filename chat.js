@@ -76,12 +76,13 @@
     node.addEventListener('submit', (e) => {
       e.preventDefault();
       const name = node.name.value.trim();
-      const phone = node.phone.value.trim();
+      const email = node.email.value.trim();
       const reason = node.reason.value.trim();
-      const digits = phone.replace(/\D/g, '');
-      if (!name || !phone || !reason) { err.textContent = 'Please fill in name, phone and reason.'; err.hidden = false; return; }
-      if (digits.length < 8) { err.textContent = 'Please enter a phone number with at least 8 digits.'; err.hidden = false; return; }
-      demoCallbacks.push({ name, phone, reason, at: new Date().toISOString() });
+      const phone = node.phone ? node.phone.value.trim() : '';
+      if (!name || !email || !reason) { err.textContent = 'Please fill in your name, email and the reason.'; err.hidden = false; return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = 'Please enter a valid email address.'; err.hidden = false; return; }
+      if (phone && phone.replace(/\D/g, '').length < 8) { err.textContent = 'If you add a phone number, it needs at least 8 digits (or leave it blank).'; err.hidden = false; return; }
+      demoCallbacks.push({ name, email, reason, phone, at: new Date().toISOString() });
       node.remove();
       const r = document.createElement('div');
       r.className = 'cb-receipt';
@@ -89,7 +90,7 @@
       t.textContent = 'Demo callback request received (not sent anywhere)';
       r.appendChild(t);
       r.appendChild(document.createElement('br'));
-      r.appendChild(document.createTextNode(`Name: ${name}\nPhone: ${phone}\nReason: ${reason}`));
+      r.appendChild(document.createTextNode(`Name: ${name}\nEmail: ${email}\nReason: ${reason}` + (phone ? `\nPhone: ${phone}` : '')));
       r.style.whiteSpace = 'pre-wrap';
       const n = document.createElement('p');
       n.className = 'fine';
