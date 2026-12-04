@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="googlebot" content="noindex, nofollow">
+<title>Unofficial demo: After-Hours Desk for Muse the Hair Room</title>
+<meta name="description" content="Unofficial demonstration chatbot. Not affiliated with Muse the Hair Room.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261204-s1">
+</head>
+<body>
+<div class="demo-banner" role="note">
+  <strong>UNOFFICIAL DEMO.</strong> “After-Hours Desk” chatbot demo prepared for Muse the Hair Room. Not affiliated with, endorsed by, or operated by Muse the Hair Room.
+  Answers come only from their public website (read 4 Dec 2026). Enquiry details are <strong>not sent or stored anywhere</strong>.
+</div>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <div class="brand"><span class="brand-main">Muse the Hair Room</span><span class="brand-tag">demo mock-up</span></div>
+    <nav class="nav-links" aria-label="Demo navigation">
+      <span>About</span><span>Store</span><span>Prices</span><span>Book an Appointment</span><span>Contact Us</span>    </nav>
+    <a class="btn btn-light" href="tel:0882119488">8211 9488</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Hyde Park · King William Road</p>
+        <h1>Muse<span class="serif"> the Hair Room</span></h1>
+        <p class="lede">A team of creative, honest and experienced hairdressers working from one of the most iconic paved roads in Adelaide.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://apps.kitomba.com/bookings/musethehairroom" target="_blank" rel="noopener noreferrer">Book an appointment</a>
+          <button class="btn btn-outline" type="button" data-open-chat>Chat with After-Hours Desk</button>
+        </div>
+      </div>
+      <aside class="special-card" aria-label="Haircutting from the Prices page">
+        <p class="special-kicker">Haircutting from the Prices page</p>
+        <p class="special-price words">$105</p>
+        <p class="special-inc"></p>
+        <ul>
+          <li>Female cut &amp; style – Stylist $105, Master $125, Director $135</li>
+          <li>Men’s cut &amp; style – Stylist $68, Master $85</li>
+          <li>Fringe trim $25</li>
+          <li>Sustainable salon fee $3</li>
+        </ul>
+        <p class="fine">As listed on the salon’s Prices page.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="wrap info-grid">
+    <div class="info-card">
+      <h2>Opening hours</h2>
+      <dl class="hours"><dt>Monday</dt><dd>Closed</dd><dt>Tuesday</dt><dd>9am – 7pm</dd><dt>Wednesday</dt><dd>10am – 5pm</dd><dt>Thursday</dt><dd>9am – 8pm</dd><dt>Friday</dt><dd>9am – 6pm</dd><dt>Saturday</dt><dd>8am – 5pm</dd><dt>Sunday</dt><dd>Closed</dd></dl>
+      
+    </div>
+    <div class="info-card">
+      <h2>Contact</h2>
+      <p>8211 9488<br>muse.thehairroom@<wbr>outlook.com<br>1/175 King William Rd, Hyde Park SA 5061</p>
+    </div>
+    <div class="info-card">
+      <h2>Try the demo chat</h2>
+      <p>Ask about opening hours, cut or colour prices, booking online, new-client deposits or late cancellations. Tap the chat bubble in the bottom-right corner.</p>
+      <button class="btn btn-primary" type="button" data-open-chat>Open chat</button>
+    </div>
+  </section>
+
+  <section class="wrap about">
+    <h2>About Muse the Hair Room</h2>
+    <p>We are a group of professional and highly talented hairdressers. A team of creative, honest and experienced hairdressers working from one of the most iconic paved roads in Adelaide. King William Road is the home to fashion, wine, food and specialty shops to indulge in before or after your visit.</p>
+    <p class="fine">Text above is quoted from the Muse the Hair Room website to show how the chat would sit on their site. This page is a simplified mock-up, not a copy of their website.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>Unofficial demo.</strong> Not affiliated with Muse the Hair Room. No customer data is collected: the chat and enquiry form run entirely in your browser.</p>
+    <p class="fine">Source of answers: <a href="https://www.musethehairroom.com/" target="_blank" rel="noopener noreferrer">musethehairroom.com</a> (public pages, read 4 Dec 2026).</p>
+  </div>
+</footer>
+
+<!-- Chat widget -->
+<button class="chat-launcher" id="chatLauncher" type="button" aria-controls="chatPanel" aria-expanded="false" aria-label="Open chat">
+  <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>
+  <span>Chat</span>
+</button>
+
+<section class="chat-panel" id="chatPanel" role="dialog" aria-modal="false" aria-labelledby="chatTitle" hidden>
+  <header class="chat-header">
+    <div>
+      <p class="chat-title" id="chatTitle">After-Hours Desk <span class="pill">Demo</span></p>
+      <p class="chat-sub">Unofficial demo for Muse the Hair Room · not affiliated</p>
+    </div>
+    <button class="icon-btn" id="chatClose" type="button" aria-label="Close chat">✕</button>
+  </header>
+  <div class="chat-body" id="chatBody" aria-live="polite"></div>
+  <div class="quick-chips" id="quickChips">
+    <button type="button" data-q="What are your opening hours?">Opening hours</button>
+    <button type="button" data-q="How much is a women’s cut and style?">Cut prices</button>
+    <button type="button" data-q="Where are you located?">Location</button>
+    <button type="button" data-q="Do new clients need to pay a deposit?">Deposits</button>
+    <button type="button" data-q="How do I book an appointment?">Booking</button>
+    <button type="button" data-q="I’d like to send an enquiry">Send an enquiry</button>
+  </div>
+  <form class="chat-input" id="chatForm" autocomplete="off">
+    <label class="sr-only" for="chatText">Type your question</label>
+    <input id="chatText" name="q" type="text" placeholder="Ask about hours, prices, location, booking…" maxlength="300">
+    <button class="btn btn-primary" type="submit">Send</button>
+  </form>
+</section>
+
+<template id="callbackTemplate">
+  <form class="callback-form" novalidate>
+    <p class="cb-title">Send an enquiry <span class="pill">Demo</span></p>
+    <label>Name<input name="name" type="text" required maxlength="80" autocomplete="off"></label>
+    <label>Email<input name="email" type="email" required maxlength="120" autocomplete="off" inputmode="email"></label>
+    <label>Reason for enquiry (e.g. booking a cut and colour)<input name="reason" type="text" required maxlength="200" autocomplete="off"></label>
+    <label>Phone (optional)<input name="phone" type="tel" maxlength="20" autocomplete="off" inputmode="tel"></label>
+    <p class="cb-note">Demo only: please don’t enter real personal details. Nothing is sent, saved or emailed.</p>
+    <p class="cb-error" hidden></p>
+    <div class="cb-actions">
+      <button class="btn btn-primary" type="submit">Send enquiry</button>
+      <button class="btn btn-ghost" type="button" data-cancel>Cancel</button>
+    </div>
+  </form>
+</template>
+
+<script src="kb.js"></script>
+<script src="chat.js"></script>
+</body>
+</html>
