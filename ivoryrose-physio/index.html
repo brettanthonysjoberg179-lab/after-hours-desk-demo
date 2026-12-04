@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="googlebot" content="noindex, nofollow">
+<title>Unofficial demo: After-Hours Desk for Ivoryrose Physiotherapy</title>
+<meta name="description" content="Unofficial demonstration chatbot. Not affiliated with Ivoryrose Physiotherapy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261204-b1">
+</head>
+<body>
+<div class="demo-banner" role="note">
+  <strong>UNOFFICIAL DEMO.</strong> “After-Hours Desk” chatbot demo prepared for Ivoryrose Physiotherapy. Not affiliated with, endorsed by, or operated by Ivoryrose Physiotherapy.
+  Answers come only from their public website (read 5 Dec 2026). Callback requests are <strong>not sent or stored anywhere</strong>.
+</div>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <div class="brand"><span class="brand-main">Ivoryrose Physiotherapy</span><span class="brand-tag">demo mock-up</span></div>
+    <nav class="nav-links" aria-label="Demo navigation">
+      <span>The Clinic</span><span>Women’s Health</span><span>Pregnancy and Post Natal</span><span>Consultation Fees</span><span>The Studio</span><span>The Gym</span>
+    </nav>
+    <a class="btn btn-light" href="tel:+61401569209">0401 569 209</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Norwood · Kensington Road</p>
+        <h1>Women’s health<span class="serif"> + physiotherapy for her</span></h1>
+        <p class="lede">More than just industry leaders in women’s health and physiotherapy, we understand, respect and celebrate the female form.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://book.nookal.com/bookings/book/cbC5F07A-14cB-Ca50-c290-fFB8f1Ac8Ea1/practitioner" target="_blank" rel="noopener noreferrer">Book an appointment</a>
+          <button class="btn btn-outline" type="button" data-open-chat>Chat with After-Hours Desk</button>
+        </div>
+      </div>
+      <aside class="special-card" aria-label="Consultation fees">
+        <p class="special-kicker">Consultation Fees</p>
+        <p class="special-price words">$239 – $294</p>
+        <p class="special-inc">Initial Consultation (Standard), 60 mins. Also listed:</p>
+        <ul>
+          <li>Initial Consultation (Short), 45 mins: $208 – $240</li>
+          <li>Follow Up Consultation: $133 – $272</li>
+          <li>Postnatal Check: $208 – $279</li>
+          <li>Pre-Class Assessment: $138 – $159</li>
+        </ul>
+        <p class="fine">As listed on the clinic’s Consultation Fees page.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="wrap info-grid">
+    <div class="info-card">
+      <h2>Opening hours</h2>
+      <p>The public website doesn’t list clinic opening hours. Please contact the clinic on 0401 569 209 to check availability, or book online.</p>
+    
+    </div>
+    <div class="info-card">
+      <h2>Contact</h2>
+      <p>0401 569 209<br>admin@<wbr>ivoryrosephysio.com.au<br>67 Kensington Road, Norwood SA 5067</p>
+    </div>
+    <div class="info-card">
+      <h2>Try the demo chat</h2>
+      <p>Ask about consultation fees, locations, health funds and Medicare, mastitis support, the cancellation policy or booking. Tap the chat bubble in the bottom-right corner.</p>
+      <button class="btn btn-primary" type="button" data-open-chat>Open chat</button>
+    </div>
+  </section>
+
+  <section class="wrap about">
+    <h2>Pelvic floor and more</h2>
+    <p>From pregnancy aches, postnatal recovery, sexual dysfunction &amp; incontinence right through to a simple desire to improve strength. Whatever your goals are, we listen thoughtfully, and treat individually.</p>
+    <p class="fine">Text above is quoted from the Ivoryrose Physiotherapy website to show how the chat would sit on their site. This page is a simplified mock-up, not a copy of their website.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>Unofficial demo.</strong> Not affiliated with Ivoryrose Physiotherapy. No patient data is collected: the chat and callback form run entirely in your browser.</p>
+    <p class="fine">Source of answers: <a href="https://www.ivoryrosephysio.com.au/" target="_blank" rel="noopener noreferrer">ivoryrosephysio.com.au</a> (public pages, read 5 Dec 2026).</p>
+  </div>
+</footer>
+
+<!-- Chat widget -->
+<button class="chat-launcher" id="chatLauncher" type="button" aria-controls="chatPanel" aria-expanded="false" aria-label="Open chat">
+  <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>
+  <span>Chat</span>
+</button>
+
+<section class="chat-panel" id="chatPanel" role="dialog" aria-modal="false" aria-labelledby="chatTitle" hidden>
+  <header class="chat-header">
+    <div>
+      <p class="chat-title" id="chatTitle">After-Hours Desk <span class="pill">Demo</span></p>
+      <p class="chat-sub">Unofficial demo for Ivoryrose Physiotherapy · not affiliated</p>
+    </div>
+    <button class="icon-btn" id="chatClose" type="button" aria-label="Close chat">✕</button>
+  </header>
+  <div class="chat-body" id="chatBody" aria-live="polite"></div>
+  <div class="quick-chips" id="quickChips">
+    <button type="button" data-q="How much is an initial consultation?">Consultation fees</button>
+    <button type="button" data-q="Where are you located?">Locations</button>
+    <button type="button" data-q="Do you accept Medicare?">Health funds & Medicare</button>
+    <button type="button" data-q="What is your cancellation policy?">Cancellation policy</button>
+    <button type="button" data-q="Do you help with mastitis?">Mastitis support</button>
+    <button type="button" data-q="I’d like a callback">Request callback</button>
+  </div>
+  <form class="chat-input" id="chatForm" autocomplete="off">
+    <label class="sr-only" for="chatText">Type your question</label>
+    <input id="chatText" name="q" type="text" placeholder="Ask about hours, parking, health funds, services…" maxlength="300">
+    <button class="btn btn-primary" type="submit">Send</button>
+  </form>
+</section>
+
+<template id="callbackTemplate">
+  <form class="callback-form" novalidate>
+    <p class="cb-title">Request a callback by email <span class="pill">Demo</span></p>
+    <label>Name<input name="name" type="text" required maxlength="80" autocomplete="off"></label>
+    <label>Email<input name="email" type="email" required maxlength="120" autocomplete="off" inputmode="email"></label>
+    <label>Reason for callback<input name="reason" type="text" required maxlength="200" autocomplete="off"></label>
+    <label>Phone (optional)<input name="phone" type="tel" maxlength="20" autocomplete="off" inputmode="tel"></label>
+    <p class="cb-note">Demo only: please don’t enter real personal details. Nothing is sent, saved or emailed.</p>
+    <p class="cb-error" hidden></p>
+    <div class="cb-actions">
+      <button class="btn btn-primary" type="submit">Send callback request</button>
+      <button class="btn btn-ghost" type="button" data-cancel>Cancel</button>
+    </div>
+  </form>
+</template>
+
+<script src="kb.js"></script>
+<script src="chat.js"></script>
+</body>
+</html>
