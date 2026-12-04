@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="googlebot" content="noindex, nofollow">
+<title>Unofficial demo: After-Hours Desk for North Adelaide Physiotherapy</title>
+<meta name="description" content="Unofficial demonstration chatbot. Not affiliated with North Adelaide Physiotherapy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261204-b1">
+</head>
+<body>
+<div class="demo-banner" role="note">
+  <strong>UNOFFICIAL DEMO.</strong> “After-Hours Desk” chatbot demo prepared for North Adelaide Physiotherapy. Not affiliated with, endorsed by, or operated by North Adelaide Physiotherapy.
+  Answers come only from their public website (read 4 Dec 2026). Callback requests are <strong>not sent or stored anywhere</strong>.
+</div>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <div class="brand"><span class="brand-main">North Adelaide Physiotherapy</span><span class="brand-tag">demo mock-up</span></div>
+    <nav class="nav-links" aria-label="Demo navigation">
+      <span>Services</span><span>Physiotherapy</span><span>Sports Physiotherapy</span><span>Foot Clinic</span><span>Massage</span><span>New Patients</span>    </nav>
+    <a class="btn btn-light" href="tel:+61870820130">(08) 7082 0130</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">North Adelaide · Tynte Street</p>
+        <h1>Expert general physiotherapy<span class="serif"> in Adelaide</span></h1>
+        <p class="lede">Helping you recover from injury, manage pain and move with confidence. Personalised physiotherapy for everyday aches, sports injuries and rehabilitation.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://north-adelaide-physio-sports-injury-clinic.cliniko.com/bookings" target="_blank" rel="noopener noreferrer">Book an appointment online</a>
+          <button class="btn btn-outline" type="button" data-open-chat>Chat with After-Hours Desk</button>
+        </div>
+      </div>
+      <aside class="special-card" aria-label="New Patient Offer">
+        <p class="special-kicker">New Patient Offer</p>
+        <p class="special-price">50% off <span>initial consult</span></p>
+        <p class="special-inc">ALL new patients</p>
+        <ul>
+          <li>Comprehensive history</li>
+          <li>Complete orthopaedic assessment</li>
+          <li>Results thoroughly explained</li>
+          <li>Detailed management plan</li>
+        </ul>
+        <p class="fine">T&amp;Cs apply: new clients only; valid when referencing the offer at booking; not valid for emergency appointments after hours and on weekends.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="wrap info-grid">
+    <div class="info-card">
+      <h2>Opening hours</h2>
+      <dl class="hours"><dt>Monday – Friday</dt><dd>8:00 am – 6:00 pm</dd></dl>
+      <p class="fine">Homepage also advertises a 7 Day Emergency Physiotherapy service.</p>
+    </div>
+    <div class="info-card">
+      <h2>Contact</h2>
+      <p>(08) 7082 0130<br>admin@<wbr>northadelaidephysiotherapy.com.au<br>Office 18/183 Tynte Street, North Adelaide SA 5006</p>
+    </div>
+    <div class="info-card">
+      <h2>Try the demo chat</h2>
+      <p>Ask about hours, the 50% off new patient offer, referrals, health funds, services or booking. Tap the chat bubble in the bottom-right corner.</p>
+      <button class="btn btn-primary" type="button" data-open-chat>Open chat</button>
+    </div>
+  </section>
+
+  <section class="wrap about">
+    <h2>Physio near the Adelaide CBD</h2>
+    <p>At North Adelaide Physiotherapy, we provide experienced, personalised physiotherapy for patients across North Adelaide, the Adelaide CBD and surrounding suburbs.</p>
+    <p class="fine">Text above is quoted from the North Adelaide Physiotherapy website to show how the chat would sit on their site. This page is a simplified mock-up, not a copy of their website.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>Unofficial demo.</strong> Not affiliated with North Adelaide Physiotherapy. No patient data is collected: the chat and callback form run entirely in your browser.</p>
+    <p class="fine">Source of answers: <a href="https://northadelaidephysiotherapy.com.au/" target="_blank" rel="noopener noreferrer">northadelaidephysiotherapy.com.au</a> (public pages, read 4 Dec 2026).</p>
+  </div>
+</footer>
+
+<!-- Chat widget -->
+<button class="chat-launcher" id="chatLauncher" type="button" aria-controls="chatPanel" aria-expanded="false" aria-label="Open chat">
+  <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>
+  <span>Chat</span>
+</button>
+
+<section class="chat-panel" id="chatPanel" role="dialog" aria-modal="false" aria-labelledby="chatTitle" hidden>
+  <header class="chat-header">
+    <div>
+      <p class="chat-title" id="chatTitle">After-Hours Desk <span class="pill">Demo</span></p>
+      <p class="chat-sub">Unofficial demo for North Adelaide Physiotherapy · not affiliated</p>
+    </div>
+    <button class="icon-btn" id="chatClose" type="button" aria-label="Close chat">✕</button>
+  </header>
+  <div class="chat-body" id="chatBody" aria-live="polite"></div>
+  <div class="quick-chips" id="quickChips">
+    <button type="button" data-q="What are your opening hours?">Opening hours</button>
+    <button type="button" data-q="What is the new patient offer?">New patient offer</button>
+    <button type="button" data-q="Do I need a referral?">Referral</button>
+    <button type="button" data-q="Do you offer no gap for health funds?">Health funds</button>
+    <button type="button" data-q="Do you do emergency appointments?">Emergency physio</button>
+    <button type="button" data-q="I’d like a callback">Request callback</button>
+  </div>
+  <form class="chat-input" id="chatForm" autocomplete="off">
+    <label class="sr-only" for="chatText">Type your question</label>
+    <input id="chatText" name="q" type="text" placeholder="Ask about hours, offers, referrals, services…" maxlength="300">
+    <button class="btn btn-primary" type="submit">Send</button>
+  </form>
+</section>
+
+<template id="callbackTemplate">
+  <form class="callback-form" novalidate>
+    <p class="cb-title">Request a callback by email <span class="pill">Demo</span></p>
+    <label>Name<input name="name" type="text" required maxlength="80" autocomplete="off"></label>
+    <label>Email<input name="email" type="email" required maxlength="120" autocomplete="off" inputmode="email"></label>
+    <label>Reason for callback<input name="reason" type="text" required maxlength="200" autocomplete="off"></label>
+    <label>Phone (optional)<input name="phone" type="tel" maxlength="20" autocomplete="off" inputmode="tel"></label>
+    <p class="cb-note">Demo only: please don’t enter real personal details. Nothing is sent, saved or emailed.</p>
+    <p class="cb-error" hidden></p>
+    <div class="cb-actions">
+      <button class="btn btn-primary" type="submit">Send callback request</button>
+      <button class="btn btn-ghost" type="button" data-cancel>Cancel</button>
+    </div>
+  </form>
+</template>
+
+<script src="kb.js"></script>
+<script src="chat.js"></script>
+</body>
+</html>
