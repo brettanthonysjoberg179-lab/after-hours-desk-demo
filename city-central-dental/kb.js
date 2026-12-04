@@ -73,6 +73,13 @@
       offerCallback: true,
     },
     {
+      id: 'emergency_service',
+      phrases: ['emergency dentist', 'emergency appointment', 'emergency appointments', 'same day appointment', 'same-day', 'emergency dental', 'priority appointment'],
+      keywords: { emergency: 3 },
+      answer: 'The public website doesn’t describe a dedicated emergency dental service. To ask about an appointment, including if you need to be seen urgently, contact City Central Dental on (08) 8231 9922 or 0407 133 436, or at reception@citycentraldental.com.au.\n\nListed hours: Monday, Wednesday and Friday 8.30am – 5pm; Tuesday and Thursday 8.30am – 7pm; public holidays closed.',
+      sources: [SRC.contact],
+    },
+    {
       id: 'services_overview',
       phrases: ['what services', 'what treatments', 'services do you offer', 'what do you offer', 'list of services', 'treatments do you provide'],
       keywords: { services: 3, treatments: 3 },
